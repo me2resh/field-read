@@ -3,7 +3,7 @@
 Read on 31 October 2026. Horizon 3 years. Public record only. No LinkedIn profile was opened.
 Fields: A = software engineering leadership in software companies of 50 to 500 people as coding agents mature; B = physical AI and robotics engineering. Depth: equal, with one shared gap: neither field's job census is complete (ATS APIs for Greenhouse, Lever, Personio and Workable were inaccessible on the day; archive queries failed), so labour counts are floors, not totals.
 Legend: ✅ cited to a source read that day and linked; 🟡 inferred from the record, or from a snippet that could not be opened; ❔ not found after looking.
-Sources: 170 footnotes across 7 lanes.
+Sources: 169 footnotes across 7 lanes.
 
 Lens: career. First run of the Field Read skill; seven lanes by a web-research agent. Shareable copy: section 10 is removed.
 
@@ -72,7 +72,6 @@ Counts are advertisements read on 31 October 2026, de-duplicated by company, tit
 | B: Gecko | 21 | 13 | 0 | unknown (US, Abu Dhabi) | 2026-10-31 | ✅ [^Bs2-9] |
 | B: Nomagic | 10 | 7 | 0 | 10%, travel up to 50% | 2026-10-31 | ✅ [^Bs2-6] |
 | B: Micropolis | 8 | 8 | 0 | unknown (Dubai) | 2026-10-31 | ✅ [^Bs2-10] |
-| B: Korial | 0 | 0 | 0 | not applicable | 2026-10-31 | ✅ [^Bs2-8] |
 
 Measured-subset management to engineering ratio: A 6 of 88 ads (6.8%) across six fully classified boards; B 6 of 196 ads (3.1%) 🟡 [^As2-12] [^Bs2-13]. Neither measures existing managerial span.
 
@@ -408,7 +407,6 @@ Removed from the shareable copy.
 [^Bs2-3]: ANYbotics, Physical AI product manager ad, read 31 October 2026 https://jobs.lever.co/anybotics/3b337f71-7867-45a7-9efa-ad08cbe84cd5
 [^Bs2-5]: Skild, Manufacturing Engineering Manager ad, read 31 October 2026 https://job-boards.greenhouse.io/skildai-careers/jobs/5421496008
 [^Bs2-6]: Nomagic, project manager ad, read 31 October 2026 https://jobs.lever.co/Nomagic/44ffeffe-c24c-49a3-903d-4a88819a2d0e
-[^Bs2-8]: Korial careers board, read 31 October 2026 https://careers.korial.com/jobs
 [^Bs2-9]: Gecko Robotics careers, read 31 October 2026 https://www.geckorobotics.com/careers
 [^Bs2-10]: Micropolis careers, read 31 October 2026 https://micropolis.ai/careers
 [^Bs2-11]: Skydio careers, read 31 October 2026 https://www.skydio.com/careers
